@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>VuePress + GitHub创建自己的博客(文档查看) | VuePress 文档</title>
+    <meta name="generator" content="VuePress 1.9.10">
+    
+    <meta name="description" content="VuePress + Github 30分钟搭建属于自己的博客网站">
+    
+    <link rel="preload" href="/example-blog/assets/css/0.styles.fc1113aa.css" as="style"><link rel="preload" href="/example-blog/assets/js/app.c1892083.js" as="script"><link rel="preload" href="/example-blog/assets/js/2.fb738199.js" as="script"><link rel="preload" href="/example-blog/assets/js/1.8e0865b0.js" as="script"><link rel="preload" href="/example-blog/assets/js/22.0d793d21.js" as="script"><link rel="prefetch" href="/example-blog/assets/js/10.3a52698d.js"><link rel="prefetch" href="/example-blog/assets/js/11.6c9dc1fd.js"><link rel="prefetch" href="/example-blog/assets/js/12.d1fac6f7.js"><link rel="prefetch" href="/example-blog/assets/js/13.e37456fe.js"><link rel="prefetch" href="/example-blog/assets/js/14.5eb02e97.js"><link rel="prefetch" href="/example-blog/assets/js/15.9747e23e.js"><link rel="prefetch" href="/example-blog/assets/js/16.0da34392.js"><link rel="prefetch" href="/example-blog/assets/js/17.4ae81fed.js"><link rel="prefetch" href="/example-blog/assets/js/18.1198418d.js"><link rel="prefetch" href="/example-blog/assets/js/19.9efc8374.js"><link rel="prefetch" href="/example-blog/assets/js/20.5d622c1c.js"><link rel="prefetch" href="/example-blog/assets/js/21.8daff977.js"><link rel="prefetch" href="/example-blog/assets/js/23.8d327e16.js"><link rel="prefetch" href="/example-blog/assets/js/24.5331c52a.js"><link rel="prefetch" href="/example-blog/assets/js/3.a5bdcc19.js"><link rel="prefetch" href="/example-blog/assets/js/4.88a56df4.js"><link rel="prefetch" href="/example-blog/assets/js/5.d749a763.js"><link rel="prefetch" href="/example-blog/assets/js/6.698f0bc7.js"><link rel="prefetch" href="/example-blog/assets/js/7.94a4c24e.js"><link rel="prefetch" href="/example-blog/assets/js/vendors~docsearch.d852a880.js">
+    <link rel="stylesheet" href="/example-blog/assets/css/0.styles.fc1113aa.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/example-blog/" aria-current="page" class="home-link router-link-exact-active router-link-active"><!----> <span class="site-name">VuePress 文档</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><a href="/example-blog/" aria-current="page" class="nav-link router-link-exact-active router-link-active">
+  
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="CodeFish的博客" class="dropdown-title"><span class="title">CodeFish的博客</span> <span class="arrow down"></span></button> <button type="button" aria-label="CodeFish的博客" class="mobile-dropdown-title"><span class="title">CodeFish的博客</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/example-blog/.html" class="nav-link">
+  Github
+</a></li><li class="dropdown-item"><!----> <a href="/example-blog/.html" class="nav-link">
+  CSDN
+</a></li><li class="dropdown-item"><!----> <a href="/example-blog/.html" class="nav-link">
+  掘金
+</a></li></ul></div></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><a href="/example-blog/" aria-current="page" class="nav-link router-link-exact-active router-link-active">
+  
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="CodeFish的博客" class="dropdown-title"><span class="title">CodeFish的博客</span> <span class="arrow down"></span></button> <button type="button" aria-label="CodeFish的博客" class="mobile-dropdown-title"><span class="title">CodeFish的博客</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/example-blog/.html" class="nav-link">
+  Github
+</a></li><li class="dropdown-item"><!----> <a href="/example-blog/.html" class="nav-link">
+  CSDN
+</a></li><li class="dropdown-item"><!----> <a href="/example-blog/.html" class="nav-link">
+  掘金
+</a></li></ul></div></div> <!----></nav>  <ul class="sidebar-links"><li><a href="/example-blog/" aria-current="page" class="active sidebar-link">首页</a><ul class="sidebar-sub-headers"><li class="sidebar-sub-header"><a href="/example-blog/#一、本地搭建" class="sidebar-link">一、本地搭建</a></li><li class="sidebar-sub-header"><a href="/example-blog/#二、基础配置" class="sidebar-link">二、基础配置</a></li><li class="sidebar-sub-header"><a href="/example-blog/#三、添加导航菜单" class="sidebar-link">三、添加导航菜单</a></li><li class="sidebar-sub-header"><a href="/example-blog/#四、添加侧边栏" class="sidebar-link">四、添加侧边栏</a></li><li class="sidebar-sub-header"><a href="/example-blog/#五、部署到-github-pages" class="sidebar-link">五、部署到 Github Pages</a></li></ul></li><li><section class="sidebar-group depth-0"><a href="/example-blog/blog/01" class="sidebar-heading clickable"><span>菜单01</span> <!----></a> <ul class="sidebar-links sidebar-group-items"><li><a href="/example-blog/blog/02.html" class="sidebar-link">菜单02</a></li></ul></section></li></ul> </aside> <main class="page"> <div class="theme-default-content content__default"><h1 id="vuepress-github创建自己的博客-文档查看"><a href="#vuepress-github创建自己的博客-文档查看" class="header-anchor">#</a> VuePress + GitHub创建自己的博客(文档查看)</h1> <h2 id="一、本地搭建"><a href="#一、本地搭建" class="header-anchor">#</a> 一、本地搭建</h2> <h3 id="第一步-新建文件夹"><a href="#第一步-新建文件夹" class="header-anchor">#</a> 第一步：新建文件夹</h3> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token comment"># 打开电脑的「终端」</span>
+<span class="token comment"># 输入命令：</span>
+<span class="token function">mkdir</span> vuepress-starter <span class="token operator">&amp;&amp;</span> <span class="token builtin class-name">cd</span> vuepress-starter
+</code></pre></div><h3 id="第二步-初始化项目"><a href="#第二步-初始化项目" class="header-anchor">#</a> 第二步：初始化项目</h3> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token comment"># 输入命令：</span>
+<span class="token function">yarn</span> init   <span class="token comment"># 或者用 npm init</span>
+</code></pre></div><h3 id="第三步-安装-vuepress"><a href="#第三步-安装-vuepress" class="header-anchor">#</a> 第三步：安装 VuePress</h3> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token comment"># 输入命令：</span>
+<span class="token function">yarn</span> <span class="token function">add</span> <span class="token parameter variable">-D</span> vuepress   <span class="token comment"># 或者用 npm install -D vuepress</span>
+</code></pre></div><h3 id="第四步-创建文档"><a href="#第四步-创建文档" class="header-anchor">#</a> 第四步：创建文档</h3> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token comment"># 输入命令：</span>
+<span class="token function">mkdir</span> docs <span class="token operator">&amp;&amp;</span> <span class="token builtin class-name">echo</span> <span class="token string">'# Hello VuePress'</span> <span class="token operator">&gt;</span> docs/README.md
+</code></pre></div><h3 id="第五步-修改配置文件"><a href="#第五步-修改配置文件" class="header-anchor">#</a> 第五步：修改配置文件</h3> <p>打开 package.json 文件，在 scripts 里添加：</p> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token punctuation">{</span>
+  <span class="token string">&quot;scripts&quot;</span><span class="token builtin class-name">:</span> <span class="token punctuation">{</span>
+    <span class="token string">&quot;docs:dev&quot;</span><span class="token builtin class-name">:</span> <span class="token string">&quot;vuepress dev docs&quot;</span>,    // 启动开发模式
+    <span class="token string">&quot;docs:build&quot;</span><span class="token builtin class-name">:</span> <span class="token string">&quot;vuepress build docs&quot;</span> // 生成最终网站
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h3 id="第六步-启动网站"><a href="#第六步-启动网站" class="header-anchor">#</a> 第六步：启动网站</h3> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token comment"># 输入命令：</span>
+<span class="token function">yarn</span> docs:dev   <span class="token comment"># 或者用 npm run docs:dev</span>
+</code></pre></div><p>本地项目搭建完成 🎉🎉🎉🎉</p> <h2 id="二、基础配置"><a href="#二、基础配置" class="header-anchor">#</a> 二、基础配置</h2> <p>在 docs 文件夹里新建 .vuepress 文件夹并添加 config.js ，所有 VuePress 相关的文件都会被放在这里。</p> <p>此时你的项目结构可能是这样：</p> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token builtin class-name">.</span>
+├─ docs
+│  ├─ README.md
+│  └─ .vuepress
+│     └─ config.js
+└─ package.json
+</code></pre></div><p>在 config.js 里写：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code>module<span class="token punctuation">.</span>exports <span class="token operator">=</span> <span class="token punctuation">{</span>
+  <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">'VuePress 文档'</span><span class="token punctuation">,</span>
+  <span class="token literal-property property">description</span><span class="token operator">:</span> <span class="token string">'VuePress + Github 30分钟搭建属于自己的博客网站'</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="三、添加导航菜单"><a href="#三、添加导航菜单" class="header-anchor">#</a> 三、添加导航菜单</h2> <p>修改 config.js 如下：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code>module<span class="token punctuation">.</span>exports <span class="token operator">=</span> <span class="token punctuation">{</span>
+    <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">'VuePress 文档'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">description</span><span class="token operator">:</span> <span class="token string">'VuePress + Github 30分钟搭建属于自己的博客网站'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">themeConfig</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+        <span class="token literal-property property">nav</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+            <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'首页'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'/'</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+            <span class="token punctuation">{</span>
+                <span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'CodeFish的博客'</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">items</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                    <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'GitHub'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'https://github.sheincorp.cn/'</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'CSDN'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'https://blog.csdn.net/weixin_41105242'</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'掘金'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'https://juejin.cn/'</span><span class="token punctuation">}</span>
+                <span class="token punctuation">]</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="四、添加侧边栏"><a href="#四、添加侧边栏" class="header-anchor">#</a> 四、添加侧边栏</h2> <p>在 docs 文件夹里新建 blog 文件夹并添加一些 .md 文档，添加后的目录如下：</p> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token builtin class-name">.</span>
+├─ docs
+│  ├─ README.md
+│  └─ .vuepress
+│     └─ config.js
+<span class="token operator">|</span>  └─ blog
+<span class="token operator">|</span>  	  └─ FirstMenu.md
+<span class="token operator">|</span>  	  └─ SecondMenu.md
+<span class="token operator">|</span>  	  └─ ThirdMenu.md
+└─ package.json
+</code></pre></div><p>修改 config.js 如下：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code>module<span class="token punctuation">.</span>exports <span class="token operator">=</span> <span class="token punctuation">{</span>
+    <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">'VuePress 文档'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">description</span><span class="token operator">:</span> <span class="token string">'VuePress + Github 30分钟搭建属于自己的博客网站'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">themeConfig</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+        <span class="token literal-property property">nav</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token operator">...</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+        <span class="token literal-property property">sidebar</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+            <span class="token punctuation">{</span>
+                <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">'首页'</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">'/'</span>
+            <span class="token punctuation">}</span><span class="token punctuation">,</span>
+            <span class="token punctuation">{</span>
+                <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">&quot;菜单一&quot;</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">'/blog/FirstMenu'</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">collapsable</span><span class="token operator">:</span> <span class="token boolean">false</span><span class="token punctuation">,</span> <span class="token comment">// 不折叠</span>
+                <span class="token literal-property property">children</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                    <span class="token punctuation">{</span> <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">&quot;菜单二&quot;</span><span class="token punctuation">,</span> <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">&quot;/blog/SecondMenu&quot;</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token punctuation">{</span> <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">&quot;菜单三&quot;</span><span class="token punctuation">,</span> <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">&quot;/blog/ThirdMenu&quot;</span> <span class="token punctuation">}</span>
+                <span class="token punctuation">]</span><span class="token punctuation">,</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><h2 id="五、部署到-github-pages"><a href="#五、部署到-github-pages" class="header-anchor">#</a> 五、部署到 Github Pages</h2> <p>首先在 Github 上新建一个仓库，这里我取的仓库名为 example-blog</p> <p>下一步，我们需要在 config.js 对应添加一个 base 路径配置：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code>module<span class="token punctuation">.</span>exports <span class="token operator">=</span> <span class="token punctuation">{</span>
+  	<span class="token comment">// 路径名为 &quot;/&lt;REPO&gt;/&quot;</span>
+    <span class="token literal-property property">base</span><span class="token operator">:</span> <span class="token string">'/example-blog/'</span><span class="token punctuation">,</span>
+  	<span class="token comment">//...</span>
+<span class="token punctuation">}</span>
+</code></pre></div><p>最终的 config.js 文件内容为：</p> <div class="language-javascript extra-class"><pre class="language-javascript"><code>module<span class="token punctuation">.</span>exports <span class="token operator">=</span> <span class="token punctuation">{</span>
+    <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">'VuePress 文档'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">description</span><span class="token operator">:</span> <span class="token string">'VuePress + Github 30分钟搭建属于自己的博客网站'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">base</span><span class="token operator">:</span> <span class="token string">'/example-blog/'</span><span class="token punctuation">,</span>
+    <span class="token literal-property property">themeConfig</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+        <span class="token literal-property property">nav</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+            <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'首页'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'/'</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+            <span class="token punctuation">{</span>
+                <span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'我的博客'</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">items</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                    <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'GitHub'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'https://github.sheincorp.cn/'</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'CSDN'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'https://blog.csdn.net/weixin_41105242'</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token punctuation">{</span><span class="token literal-property property">text</span><span class="token operator">:</span> <span class="token string">'掘金'</span><span class="token punctuation">,</span> <span class="token literal-property property">link</span><span class="token operator">:</span> <span class="token string">'https://juejin.cn/'</span><span class="token punctuation">}</span>
+                <span class="token punctuation">]</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">]</span><span class="token punctuation">,</span>
+        <span class="token literal-property property">sidebar</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+            <span class="token punctuation">{</span>
+                <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">'首页'</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">'/'</span>
+            <span class="token punctuation">}</span><span class="token punctuation">,</span>
+            <span class="token punctuation">{</span>
+                <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">&quot;菜单一&quot;</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">'/blog/FirstMenu'</span><span class="token punctuation">,</span>
+                <span class="token literal-property property">collapsable</span><span class="token operator">:</span> <span class="token boolean">false</span><span class="token punctuation">,</span> <span class="token comment">// 不折叠</span>
+                <span class="token literal-property property">children</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+                    <span class="token punctuation">{</span> <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">&quot;菜单二&quot;</span><span class="token punctuation">,</span> <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">&quot;/blog/SecondMenu&quot;</span> <span class="token punctuation">}</span><span class="token punctuation">,</span>
+                    <span class="token punctuation">{</span> <span class="token literal-property property">title</span><span class="token operator">:</span> <span class="token string">&quot;菜单三&quot;</span><span class="token punctuation">,</span> <span class="token literal-property property">path</span><span class="token operator">:</span> <span class="token string">&quot;/blog/ThirdMenu&quot;</span> <span class="token punctuation">}</span>
+                <span class="token punctuation">]</span><span class="token punctuation">,</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">]</span>
+    <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre></div><p>然后我们在项目 vuepress-starter 目录下建立一个脚本文件 deploy.sh</p> <div class="language-shell extra-class"><pre class="language-shell"><code><span class="token shebang important">#!/usr/bin/env sh</span>
+
+<span class="token comment"># 确保脚本抛出遇到的错误</span>
+<span class="token builtin class-name">set</span> <span class="token parameter variable">-env</span>
+
+<span class="token comment"># 生成静态文件</span>
+<span class="token function">npm</span> run docs:build
+
+<span class="token comment"># 进入生成的文件夹</span>
+<span class="token builtin class-name">cd</span> docs/.vuepress/dist
+
+<span class="token function">git</span> init
+<span class="token function">git</span> <span class="token function">add</span> <span class="token parameter variable">-A</span>
+<span class="token function">git</span> commit <span class="token parameter variable">-m</span> <span class="token string">'deploy'</span>
+<span class="token function">git</span> branch <span class="token parameter variable">-M</span> main
+<span class="token function">git</span> remote <span class="token function">add</span> origin https://github.com/wenyang95/example-blog.git
+<span class="token function">git</span> push <span class="token parameter variable">-f</span> origin main:pages
+
+<span class="token builtin class-name">cd</span> -
+
+</code></pre></div><p>然后直接运行deploy.sh这个文件即可</p> <p>应为是提交到GitHub 所以第一次可能会出现git提交需要Github授权等操作 正常完成操作即可</p> <p>然后就可以看到代码已成功提交到了远程仓库中的pages分支</p> <p>我们可以在仓库的Settings -&gt; Pages中看到部署完成的文档地址</p> <p>如果没有地址可以看一下 Build and deployment配置中Branch是否关联的项目地址</p> <p>如果没有就关联一下例如: 找到pages(代码提交的分支) 选择 点击保存后；刷新页面 即可看到文档部署地址啦</p> <p>完结! 🚀🚀🚀🚀🚀 🎇🎇🎇🎇</p> <p>最最最最后每一次文章内容的更新, 重新执行deploy.sh文件即可</p></div> <footer class="page-edit"><!----> <!----></footer> <div class="page-nav"><p class="inner"><!----> <span class="next"><a href="/example-blog/blog/02.html">
+        菜单02
+      </a>
+      →
+    </span></p></div> </main></div><div class="global-ui"></div></div>
+    <script src="/example-blog/assets/js/app.c1892083.js" defer></script><script src="/example-blog/assets/js/2.fb738199.js" defer></script><script src="/example-blog/assets/js/1.8e0865b0.js" defer></script><script src="/example-blog/assets/js/22.0d793d21.js" defer></script>
+  </body>
+</html>
